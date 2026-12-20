@@ -1,4 +1,6 @@
 {
+  "author": "Shahnawaz Khurram",
+  "organization": "Signal Research Lab",
   "capture_file": "data/ula16_soi14_jammers_m32_p46.cf32",
   "capture_sha256": "914d88388492c9ced4cde2594ee8791fa75da7ac8d9148737dc59878e6d7f869",
   "array_geometry": "16-element half-wavelength ULA",

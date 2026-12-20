@@ -21,3 +21,11 @@ python3 generate_artifacts.py
 - **IQ File:** `data/ula16_soi14_jammers_m32_p46.cf32` (`complex64`, `16 x 1024` array snapshots: `+14.0°` QPSK SOI + `-32.0°` & `+46.0°` `+26 dB` directional jammers)
 - **Audit Report & SHA-256:** `reports/beamforming_benchmark_report.json`
 - **Verification Status:** `5/5 pytest` passing (`hardware_status: NOT_EXECUTED`).
+
+---
+
+## Author & License
+
+- **Author:** Shahnawaz Khurram — Principal RF & DSP Engineer
+- **Organization:** [Signal Research Lab](https://github.io)
+- **License:** MIT License (`Copyright (c) 2026 Shahnawaz Khurram — Signal Research Lab`)
