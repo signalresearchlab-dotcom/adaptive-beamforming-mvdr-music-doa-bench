@@ -1,0 +1,23 @@
+{
+  "capture_file": "data/ula16_soi14_jammers_m32_p46.cf32",
+  "capture_sha256": "914d88388492c9ced4cde2594ee8791fa75da7ac8d9148737dc59878e6d7f869",
+  "array_geometry": "16-element half-wavelength ULA",
+  "true_angles_deg": [
+    -32.0,
+    14.0,
+    46.0
+  ],
+  "detected_angles_deg": [
+    -32.0,
+    14.0,
+    46.0
+  ],
+  "sinr_conventional_db": 10.29,
+  "sinr_mvdr_db": 16.22,
+  "sinr_gain_db": 5.93,
+  "jammer_null_gains_db": {
+    "-32.0_deg": -46.88,
+    "+46.0_deg": -50.66
+  },
+  "hardware_status": "NOT_EXECUTED (synthetic 16-channel complex64 ULA benchmark)"
+}
