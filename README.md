@@ -4,10 +4,10 @@ Industrial EW, anti-jamming GNSS/SATCOM, and 5G/6G phased-array DSP engine imple
 
 ## Diagnostic Visualizations
 
-![MUSIC vs Bartlett DoA Spectrum](https://https://githubusercontent.com/signalresearchlab-dotcom/adaptive-beamforming-mvdr-music-doa-bench/main/plots/01_music_vs_bartlett_doa_spectrum.png)
-![MVDR Adaptive Beampattern Nulls](https://https://githubusercontent.com/signalresearchlab-dotcom/adaptive-beamforming-mvdr-music-doa-bench/main/plots/02_mvdr_adaptive_beampattern_nulls.png)
-![SINR Improvement Across JNR](https://https://githubusercontent.com/signalresearchlab-dotcom/adaptive-beamforming-mvdr-music-doa-bench/main/plots/03_sinr_improvement_across_jnr.png)
-![Array Covariance Eigenvalues](https://https://githubusercontent.com/signalresearchlab-dotcom/adaptive-beamforming-mvdr-music-doa-bench/main/plots/04_array_snapshot_iq_and_eigenvalues.png)
+![MUSIC vs Bartlett DoA Spectrum](plots/01_music_vs_bartlett_doa_spectrum.png)
+![MVDR Adaptive Beampattern Nulls](plots/02_mvdr_adaptive_beampattern_nulls.png)
+![SINR Improvement Across JNR](plots/03_sinr_improvement_across_jnr.png)
+![Array Covariance Eigenvalues](plots/04_array_snapshot_iq_and_eigenvalues.png)
 
 ## Quickstart & CLI
 ```bash
